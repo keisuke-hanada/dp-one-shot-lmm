@@ -1,6 +1,9 @@
 # Differentially Private One-Shot Federated Inference for Linear Mixed Models via Lossless Likelihood Reconstruction
 
-This folder contains the supplementary R programs for the paper titled "Differentially Private One-Shot Federated Inference for Linear Mixed Models via Lossless Likelihood Reconstruction." The materials are intended to reproduce the simulation studies and the real-data analysis presented in the paper.
+This repository contains the supplementary R programs for the paper titled "Differentially Private One-Shot Federated Inference for Linear Mixed Models via Lossless Likelihood Reconstruction." The materials are intended to reproduce the simulation studies and the real-data analysis presented in the paper [[link](https://arxiv.org/abs/2604.00410)].
+
+- Hanada, K., Shimokawa, T & Maruo, K. (2026). Differentially Private One-Shot Federated Inference for Linear Mixed Models via Lossless Likelihood Reconstruction. *arXiv*, doi: 10.48550/arXiv.2604.00410.
+
 
 ## Directory Structure
 
